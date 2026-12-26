@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>M</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://sdl9898.github.io/</id>
+  <link href="https://sdl9898.github.io/" rel="alternate"/>
+  <link href="https://sdl9898.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, M</rights>
+  <subtitle>记录学习、编程与生活</subtitle>
+  <title>M 的小站</title>
+  <updated>2026-12-26T06:08:00.394Z</updated>
+  <entry>
+    <author>
+      <name>M</name>
+    </author>
+    <category term="技术" scheme="https://sdl9898.github.io/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="Hexo" scheme="https://sdl9898.github.io/tags/Hexo/"/>
+    <category term="博客" scheme="https://sdl9898.github.io/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <content>
+      <![CDATA[<p>欢迎来到我的个人博客！</p><p>这篇文章记录我用 <strong>Hexo</strong> 搭建这个博客的过程，也当作以后重新折腾时的备忘。</p><h2 id="环境准备"><a href="#环境准备" class="headerlink" title="环境准备"></a>环境准备</h2><ol><li>下载并安装 Node.js</li><li>下载并安装 Git</li><li>注册一个 GitHub 账号（以后用来把博客发布到网上）</li><li>安装 Hexo</li></ol><h2 id="创建博客"><a href="#创建博客" class="headerlink" title="创建博客"></a>创建博客</h2><p>博客建好后，所有命令都在博客文件夹里执行：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> hexo-blog</span><br><span class="line">npx hexo clean</span><br><span class="line">npx hexo generate</span><br><span class="line">npx hexo server</span><br></pre></td></tr></table></figure><p>运行 <code>hexo server</code> 后，在浏览器打开 <code>http://localhost:4000</code> 就能预览。</p><h2 id="写一篇文章"><a href="#写一篇文章" class="headerlink" title="写一篇文章"></a>写一篇文章</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npx hexo new <span class="string">&quot;文章标题&quot;</span></span><br></pre></td></tr></table></figure><p>新文章会生成在 <code>source/_posts/</code> 文件夹里，用任何文本编辑器打开修改即可。</p><h2 id="装饰博客"><a href="#装饰博客" class="headerlink" title="装饰博客"></a>装饰博客</h2><ul><li>在 <code>_config.yml</code> 里修改博客名称、副标题、作者等基本信息</li><li>在 <code>_config.landscape.yml</code> 里修改导航菜单、背景图、侧边栏等主题设置</li><li>在 <code>source/_posts/</code> 里写文章，在 <code>source/about/index.md</code> 里写“关于我”</li><li>把图片放到 <code>source/images/</code>，在文章里用 <code>![](/images/图片名.jpg)</code> 引用</li></ul><h2 id="发布到-GitHub-Pages"><a href="#发布到-GitHub-Pages" class="headerlink" title="发布到 GitHub Pages"></a>发布到 GitHub Pages</h2><p>等 GitHub 账号准备好之后，把生成好的静态网页发布到 GitHub Pages，别人就能通过网址访问这个博客了。</p><blockquote><p>记录学习，也记录生活。慢慢写，慢慢积累。</p></blockquote>]]>
+    </content>
+    <id>https://sdl9898.github.io/2026/12/26/how-to-build-this-blog/</id>
+    <link href="https://sdl9898.github.io/2026/12/26/how-to-build-this-blog/"/>
+    <published>2026-12-26T06:20:00.000Z</published>
+    <summary>
+      <![CDATA[<p>欢迎来到我的个人博客！</p>
+<p>这篇文章记录我用 <strong>Hexo</strong> 搭建这个博客的过程，也当作以后重新折腾时的备忘。</p>
+<h2 id="环境准备"><a href="#环境准备" class="headerlink" title="环境]]>
+    </summary>
+    <title>如何搭建个人博客？</title>
+    <updated>2026-12-26T06:08:00.394Z</updated>
+  </entry>
+</feed>
